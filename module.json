@@ -1,0 +1,8 @@
+{
+    "name": "C4SPay",
+    "version": "1.0.0",
+    "description": "C4S (c4.skin) payment gateway — sell CS2 skins via widget",
+    "authors": ["Flames"],
+    "providers": ["Flute\\Modules\\C4SPay\\ServiceProviders\\C4SPayServiceProvider"],
+    "dependencies": {}
+}
